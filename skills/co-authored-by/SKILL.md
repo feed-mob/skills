@@ -11,10 +11,10 @@ The agent is the product hosting the session. For example, Pi running Claude use
 
 ## Steps
 
-1. Name the product you are. Done when you have its line in Trailers, or the unknown-email line.
+1. Identify the product hosting the session.
 2. Read the repo's attribution rule in `AGENTS.md` or `CLAUDE.md`. Done when you have that rule, or both files are silent.
 3. When a repo rule exists, it replaces the table. Done when the message matches that rule, or both files are silent.
-4. When both files are silent, end with the product line or the unknown-email line. With no GitHub login, the message names the product. Done when the message ends with that text.
+4. When both files are silent, copy the product's line from Trailers. For an unlisted product, follow Unlisted products.
 5. Put `Model: <id>` on the line before the agent trailer. The id is the one your harness reports for this session. Done when that line names the id, or the harness reports none and the line is absent.
 6. Commit with the current git identity. Done when `git log -1` shows that identity as Author.
 7. Amend until `%B` matches the message you chose. Done when the chosen trailer appears once, and `Model:` holds the id the harness reported when it reported one.
@@ -34,13 +34,15 @@ Copy the line. The name is the product. `Co-authored-by` and `Co-Authored-By` ar
 - **Command Code:** `Co-authored-by: CommandCodeBot <noreply@commandcode.ai>`
 - **Pi:** `Co-Authored-By: Pi <noreply@pi.dev>`
 
-## Unknown email
+## Unlisted products
+
+Include an email only when the product officially documents it for commit attribution. Otherwise write `Co-authored-by: <product name>` using the product name alone. For example:
 
 ```
-Co-authored-by: <login> <login>@users.noreply.github.com
+Co-authored-by: OpenCode
 ```
 
-The login is the GitHub account. The name and the address both use it.
+Never construct a GitHub noreply address from a product name or login. It can credit an unrelated account.
 
 ## Message
 
