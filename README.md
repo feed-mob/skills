@@ -8,7 +8,7 @@ A collection of skills for Claude agents to perform specialized tasks.
 
 ## Available Skills
 
-This repository contains 6 specialized skills organized by domain:
+This repository contains specialized skills organized by domain:
 
 ### 🎨 Content Creation & Brand Management
 
@@ -38,6 +38,10 @@ Create, edit, and analyze PowerPoint presentations with professional styling, th
 **Use when:** Creating or editing PowerPoint presentations, especially for FeedMob or professional business contexts.
 
 ### 📊 Data Analysis & Processing
+
+#### [binance-youappi-report](skills/binance-youappi-report/SKILL.md)
+
+Prepare Binance <> YouAppi ROAS workbooks and a verified Gmail draft for manual send. The weekly workflow targets Sunday at 23:00 Pacific and requires dated Saturday coverage for iOS and Android. Invoke the skill explicitly and use the report owner’s approved source access and delivery settings.
 
 #### [civitai-analyst](skills/civitai-analyst/)
 Generate and execute SQL queries against the civitai_records PostgreSQL database to analyze video performance on Civitai platform.
@@ -176,8 +180,9 @@ Skills can be automatically activated when you mention certain keywords or phras
 ```
 agent-skills/
 ├── .claude-plugin/          # Claude Code plugin configuration
-├── skills/                  # 6 skill implementations
+├── skills/                  # Skill implementations
 │   ├── ai-news-daily/
+│   ├── binance-youappi-report/
 │   ├── civitai-analyst/
 │   ├── feedmob-brand-guidelines/
 │   ├── feedmob-presentations/
@@ -220,7 +225,7 @@ description: A clear description of what this skill does and when to use it
 ### Claude Code
 You can register this repository as a Claude Code Plugin marketplace by running the following command in Claude Code:
 ```
-/plugin marketplace add feed-mob/agent-skills
+/plugin marketplace add feed-mob/skills
 ```
 
 Then, to install a specific set of skills:
@@ -236,6 +241,8 @@ Alternatively, directly install either Plugin via:
 ```
 
 After installing the plugin, you can use the skill by just mentioning it.
+
+To install the Binance <> YouAppi workflow use `/plugin install binance-youappi-report --marketplace feed-mob/skills`, then invoke `/binance-youappi-report:binance-youappi-report` with `weekly` or `monthly`.
 
 ### Claude.ai
 To use any skill from this repository or upload custom skills, follow the instructions in [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude#h_a4222fa77b).

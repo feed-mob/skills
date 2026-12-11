@@ -49,6 +49,11 @@
       "name": "feedmob-reporting-skills",
       "description": "FeedMob reporting analysis and data verification workflows using feedmob-reporting MCP tools. Use when checking spend data, comparing reports, analyzing Possible Finance metrics, verifying InMobi data, or performing any FeedMob reporting tasks that involve Singular reports, AppsFlyer data, direct spend validation, or gross spend calculations.",
       "path": "skills/feedmob-reporting-skills"
+    },
+    {
+      "name": "binance-youappi-report",
+      "description": "Run one Binance<>Youappi weekly or monthly ROAS report.",
+      "path": "skills/binance-youappi-report"
     }
   ]
 }

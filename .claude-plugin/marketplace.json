@@ -82,6 +82,15 @@
       "skills": [
         "./skills/feedmob-reporting-skills"
       ]
+    },
+    {
+      "name": "binance-youappi-report",
+      "description": "Binance<>Youappi weekly and monthly ROAS reporting with a verified Gmail draft for manual send",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/binance-youappi-report"
+      ]
     }
   ]
 }
